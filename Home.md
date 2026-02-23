@@ -1,0 +1,23 @@
+# Welcome to the vlm_learn wiki!
+Welcome to the AI Data Integrity Pipeline
+
+This repository hosts a suite of Local-First Python scripts designed for the high-fidelity auditing of image and video datasets using Vision-Language Models (VLM).
+Core Philosophy
+
+    Privacy: Data never leaves your local Ubuntu environment.
+
+    Cost: Zero per-token API costs by running models locally.
+
+    Reliability: Functional without internet connectivity.
+
+The Pipeline at a Glance
+
+    Preparation: Standardize datasets using batch_resizer.py.
+
+    Triage: Automated filtering via vegetable_evaluator.py.
+
+    Human Validation: Manual override with quarantine_validator.py.
+
+    Deep Auditing: Interactive reasoning via visual_quality_auditor.py and video_auditor.py.
+
+    Spatial Analysis: Precise labeling with object_detector.py.
