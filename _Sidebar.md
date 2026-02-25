@@ -8,7 +8,7 @@ Triage & Validation
 * [♻️ Quarantine Validator](https://www.google.com/search?q=Quarantine-Validator) 
 
 Advanced Auditing
-* [▣ ⌖  Object Detector](https://www.google.com/search?q=Object-Detector) 
+* [▣ ⌖  Object Detector](https://github.com/baqwas/vlm_learn/wiki/ObjectDetector.md) 
 * [🖼️✨ Visual Quality Auditor](https://www.google.com/search?q=Visual-Quality-Auditor) 
 * [📽️🔍 Video Auditor](https://www.google.com/search?q=Video-Auditor) 
 
