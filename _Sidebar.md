@@ -15,5 +15,5 @@ Advanced Auditing
 Configuration
 * [🎛️📜 Config Guide](https://www.google.com/search?q=Config-Guide)
 
-> **© 2026 [Your Name]** > Licensed under the [MIT License](LICENSE).  
+> **© 2026 ParkCircus Productions** > Licensed under the [MIT License](LICENSE.md).  
 > *Built with ❤️ & 🙌 for the open-source community.*
