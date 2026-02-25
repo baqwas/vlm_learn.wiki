@@ -49,12 +49,3 @@ ERROR | Inference Timeout | Logs specific image failure and clears VRAM for the 
 
 
 > 🏎️ Hardware Performance Tip (2026)
-## 📊 Error Handling &amp; Resilience</h3>
-Level | Scenario | Action
--- | -- | --
-CRITICAL | Model load failure | Script terminates; logs VLM ID error.
-CRITICAL | Missing target items | Script terminates; logs config error.
-ERROR | Regex Parsing Failure | Logs invalid response format and continues to the next frame.
-ERROR | Inference Timeout | Logs specific image failure and clears VRAM for the next task.
-
-> 🏎️ Hardware Performance Tip (2026)
