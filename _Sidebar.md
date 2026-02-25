@@ -1,4 +1,4 @@
-[🏠︎Home](https://www.google.com/search?q=Home) 
+[🏠︎Home](https://github.com/baqwas/vlm_learn/wiki) 
 
 Data Preparation
 * [⇶ ⛶ Batch Resizer](https://github.com/baqwas/vlm_learn/wiki/BatchResizer.md) 
