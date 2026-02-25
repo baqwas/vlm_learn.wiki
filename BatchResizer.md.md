@@ -49,3 +49,8 @@ INFO | Successful resize | Logs file completion and increments success counter.
 
 2. Execution: 
 
+```bash
+python batch_resizer.py
+```
+
+
