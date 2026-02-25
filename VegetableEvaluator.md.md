@@ -35,8 +35,8 @@ The script executes a five-stage automated pipeline:
 2. **Model Loading**: Ingests Google SigLIP weights and processors via the Transformers library.
 3. **Inference**: Iterates through the dataset, calculating the probability that an image matches any of the provided vegetable labels.
 4. **Triage**:
-  * _MATCH_: If the confidence meets the threshold, the result is tallied and kept in the output directory.
-  * _UNCERTAIN_: If below threshold, the file is moved to quarantine.
+     * _MATCH_: If the confidence meets the threshold, the result is tallied and kept in the output directory.
+     * _UNCERTAIN_: If below threshold, the file is moved to quarantine.
 5. **Analytics**: Generates a final report with category breakdowns and success percentages.
 
 ## 📊 Error Handling & Triage Strategy
