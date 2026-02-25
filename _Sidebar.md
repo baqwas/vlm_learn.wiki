@@ -4,7 +4,7 @@ Data Preparation
 * [⇶ ⛶ Batch Resizer](https://github.com/baqwas/vlm_learn/wiki/BatchResizer.md) 
 
 Triage & Validation
-* [👁️‍🗨️ Evaluator](https://www.google.com/search?q=Vegetable-Evaluator) 
+* [👁️‍🗨️ Evaluator](https://github.com/baqwas/vlm_learn/wiki/VegetableEvaluator.md) 
 * [♻️ Quarantine Validator](https://www.google.com/search?q=Quarantine-Validator) 
 
 Advanced Auditing
