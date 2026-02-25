@@ -1,7 +1,7 @@
 [🏠︎Home](https://www.google.com/search?q=Home) 
 
 Data Preparation
-* [⇶ ⛶ Batch Resizer](https://www.google.com/search?q=Batch-Resizer) 
+* [⇶ ⛶ Batch Resizer](https://github.com/baqwas/vlm_learn/wiki/BatchResizer.md) 
 
 Triage & Validation
 * [👁️‍🗨️ Evaluator](https://www.google.com/search?q=Vegetable-Evaluator) 
