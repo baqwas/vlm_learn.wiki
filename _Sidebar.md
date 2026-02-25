@@ -14,3 +14,6 @@ Advanced Auditing
 
 Configuration
 * [🎛️📜 Config Guide](https://www.google.com/search?q=Config-Guide)
+
+> **© 2026 [Your Name]** > Licensed under the [MIT License](LICENSE).  
+> *Built with ❤️ & 🙌 for the open-source community.*
