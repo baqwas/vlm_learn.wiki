@@ -9,6 +9,6 @@ This repository hosts a suite of Local-First Python scripts designed for the hig
 ## The Pipeline at a Glance 
 * **Preparation**: Standardize datasets using batch_resizer.py 
 * **Triage**: Automated filtering via vegetable_evaluator.py 
-* **Human** Validation: Manual override with quarantine_validator.py 
+* **Human Validation**: Manual override with quarantine_validator.py 
 * **Deep Auditing**: Interactive reasoning via visual_quality_auditor.py and video_auditor.py 
 * **Spatial Analysis**: Precise labeling with object_detector.py 
