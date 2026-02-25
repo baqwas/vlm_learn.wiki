@@ -12,3 +12,5 @@ This repository hosts a suite of Local-First Python scripts designed for the hig
 * **Human Validation**: Manual override with quarantine_validator.py 
 * **Deep Auditing**: Interactive reasoning via visual_quality_auditor.py and video_auditor.py 
 * **Spatial Analysis**: Precise labeling with object_detector.py 
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
