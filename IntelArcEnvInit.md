@@ -9,7 +9,7 @@
 ## 1. Project Scaffolding (IDE)
 
 1. **Create New Project:**
-* Location: `C:\Users\chowkidar\PycharmProjects\Intel_Arc`
+* Location: `C:\Users\<user>\PycharmProjects\Intel_Arc`
 * Interpreter: **New Virtualenv** (Base: Python 3.11)
 
 
