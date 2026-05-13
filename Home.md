@@ -15,6 +15,7 @@ This repository hosts a suite of Local-First Python scripts designed for the hig
 ## Intel Arc Explorations
 * **[Environment](https://github.com/baqwas/vlm_learn/wiki/IntelArcEnvInit)**: Basic steps to prepare for self-paced exercises 
 * **[OpenVINO](https://github.com/baqwas/vlm_learn/wiki/IntelArcAccelviaOpenVINO)**: Intel arc Acceleration via OpenVINO 
+* **[Implementation](https://github.com/baqwas/vlm_learn/wiki/IntelArcMultiBackendImplementation)**: Intel Arc Multi-Backend Implementation
 
 ---
 
