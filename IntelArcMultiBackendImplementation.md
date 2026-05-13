@@ -16,5 +16,6 @@ Pipeline | Target Device | Framework | 	Latency (1M Samples)
 **Telemetry Audit** | Arc iGPU | OpenVINO | 16.6 ms 
 **Forensic Sentinel** | Arc iGPU | DirectML (Native) | 10.6 ms - 31.2 ms 
 
-📝 Strategic Conclusion
+📝 Strategic Conclusion 
+
 The Intel Arc hardware is now fully harnessed. By using **OpenVINO** for the final "Sentinel" and **DirectML** for the "Manifold Training," we have a robust, architecturally sound ecosystem for the **BeUlta Suite**. You've effectively proven that while the high-level wrappers may be brittle, the underlying hardware is more than capable of industrial-grade telemetry forensics.
