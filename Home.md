@@ -7,11 +7,11 @@ This repository hosts a suite of Local-First Python scripts designed for the hig
 * **Cost**: Zero per-token API costs by running models locally 
 * **Reliability**: Functional without internet connectivity 
 ## The Pipeline at a Glance 
-* **Preparation**: Standardize datasets using batch_resizer.py 
-* **Triage**: Automated filtering via vegetable_evaluator.py 
-* **Human Validation**: Manual override with quarantine_validator.py 
-* **Deep Auditing**: Interactive reasoning via visual_quality_auditor.py and video_auditor.py 
-* **Spatial Analysis**: Precise labeling with object_detector.py 
+* **Preparation**: Standardize datasets using `batch_resizer.py` 
+* **Triage**: Automated filtering via `vegetable_evaluator.py` 
+* **Human Validation**: Manual override with `quarantine_validator.py` 
+* **Deep Auditing**: Interactive reasoning via `visual_quality_auditor.py` and `video_auditor.py` 
+* **Spatial Analysis**: Precise labeling with `object_detector.py` 
 ## Intel Arc Explorations
 * **[Environment](https://github.com/baqwas/vlm_learn/wiki/IntelArcEnvInit)**: Basic steps to prepare for self-paced exercises 
 * **[OpenVINO](https://github.com/baqwas/vlm_learn/wiki/IntelArcAccelviaOpenVINO)**: Intel arc Acceleration via OpenVINO 
