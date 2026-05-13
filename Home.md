@@ -13,8 +13,11 @@ This repository hosts a suite of Local-First Python scripts designed for the hig
 * **Deep Auditing**: Interactive reasoning via visual_quality_auditor.py and video_auditor.py 
 * **Spatial Analysis**: Precise labeling with object_detector.py 
 ## Intel Arc Explorations
-* **[Environment](https://github.com/baqwas/vlm_learn/wiki/IntelArcEnvInit)**: Basic steps to prepare for self-paced exercises
+* **[Environment](https://github.com/baqwas/vlm_learn/wiki/IntelArcEnvInit)**: Basic steps to prepare for self-paced exercises 
+* **[OpenVINO](https://github.com/baqwas/vlm_learn/wiki/IntelArcAccelviaOpenVINO)**: Intel arc Acceleration via OpenVINO 
+
 ---
+
 ### ⚖️ License
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)  
 © 2026 **ParkCircus Productions** • All rights reserved.
